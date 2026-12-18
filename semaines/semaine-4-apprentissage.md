@@ -5,12 +5,12 @@
 ## Liens
 | Ressource | Lien |
 |---|---|
-| Vidéo du cours (YouTube, sous-titres FR auto possibles) | https://youtu.be/-g0iJjnO2_w |
-| Page officielle de la semaine | https://cs50.harvard.edu/ai/weeks/4/ |
-| Notes du cours (anglais) | https://cs50.harvard.edu/ai/notes/4/ |
-| Diapositives (PDF) | https://cdn.cs50.net/ai/2020/spring/lectures/4/lecture4.pdf |
-| Code montré en cours | https://cdn.cs50.net/ai/2020/spring/lectures/4/src4.zip |
-| Quiz | https://cs50.harvard.edu/ai/quizzes/4/ |
+| Vidéo du cours (YouTube, sous-titres FR auto possibles) | <https://youtu.be/-g0iJjnO2_w> |
+| Page officielle de la semaine | <https://cs50.harvard.edu/ai/weeks/4/> |
+| Notes du cours (anglais) | <https://cs50.harvard.edu/ai/notes/4/> |
+| Diapositives (PDF) | <https://cdn.cs50.net/ai/2020/spring/lectures/4/lecture4.pdf> |
+| Code montré en cours | <https://cdn.cs50.net/ai/2020/spring/lectures/4/src4.zip> |
+| Quiz | <https://cs50.harvard.edu/ai/quizzes/4/> |
 
 ## Le cours en bref
 
@@ -136,8 +136,8 @@ L'algorithme **k-moyennes (k-means)** :
 
 | | |
 |---|---|
-| Consigne officielle | https://cs50.harvard.edu/ai/projects/4/shopping/ |
-| Fichiers de départ | https://cdn.cs50.net/ai/2023/x/projects/4/shopping.zip (déjà dans `cs50-ai/semaine-4/shopping`) |
+| Consigne officielle | <https://cs50.harvard.edu/ai/projects/4/shopping/> |
+| Fichiers de départ | <https://cdn.cs50.net/ai/2023/x/projects/4/shopping.zip> (déjà dans `cs50-ai/semaine-4/shopping`) |
 | Dépendances | `pip3 install scikit-learn` |
 
 ### Ce qu'on te donne
@@ -234,8 +234,8 @@ Vise une sensibilité et une spécificité raisonnables toutes les deux, pas une
 
 | | |
 |---|---|
-| Consigne officielle | https://cs50.harvard.edu/ai/projects/4/nim/ |
-| Fichiers de départ | https://cdn.cs50.net/ai/2023/x/projects/4/nim.zip (déjà dans `cs50-ai/semaine-4/nim`) |
+| Consigne officielle | <https://cs50.harvard.edu/ai/projects/4/nim/> |
+| Fichiers de départ | <https://cdn.cs50.net/ai/2023/x/projects/4/nim.zip> (déjà dans `cs50-ai/semaine-4/nim`) |
 | Dépendances | aucune |
 
 ### Ce qu'on te donne

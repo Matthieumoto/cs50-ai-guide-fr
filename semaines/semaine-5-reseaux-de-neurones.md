@@ -5,12 +5,12 @@
 ## Liens
 | Ressource | Lien |
 |---|---|
-| Vidéo du cours (YouTube, sous-titres FR auto possibles) | https://youtu.be/J1QD9hLDEDY |
-| Page officielle de la semaine | https://cs50.harvard.edu/ai/weeks/5/ |
-| Notes du cours (anglais) | https://cs50.harvard.edu/ai/notes/5/ |
-| Diapositives (PDF) | https://cdn.cs50.net/ai/2020/spring/lectures/5/lecture5.pdf |
-| Code montré en cours | https://cdn.cs50.net/ai/2020/spring/lectures/5/src5.zip |
-| Quiz | https://cs50.harvard.edu/ai/quizzes/5/ |
+| Vidéo du cours (YouTube, sous-titres FR auto possibles) | <https://youtu.be/J1QD9hLDEDY> |
+| Page officielle de la semaine | <https://cs50.harvard.edu/ai/weeks/5/> |
+| Notes du cours (anglais) | <https://cs50.harvard.edu/ai/notes/5/> |
+| Diapositives (PDF) | <https://cdn.cs50.net/ai/2020/spring/lectures/5/lecture5.pdf> |
+| Code montré en cours | <https://cdn.cs50.net/ai/2020/spring/lectures/5/src5.zip> |
+| Quiz | <https://cs50.harvard.edu/ai/quizzes/5/> |
 
 ## Le cours en bref
 
@@ -122,8 +122,8 @@ On peut aussi sauvegarder un modèle entraîné dans un fichier pour le réutili
 
 | | |
 |---|---|
-| Consigne officielle | https://cs50.harvard.edu/ai/projects/5/traffic/ |
-| Fichiers de départ | https://cdn.cs50.net/ai/2023/x/projects/5/traffic.zip (déjà dans `cs50-ai/semaine-5/traffic`) |
+| Consigne officielle | <https://cs50.harvard.edu/ai/projects/5/traffic/> |
+| Fichiers de départ | <https://cdn.cs50.net/ai/2023/x/projects/5/traffic.zip> (déjà dans `cs50-ai/semaine-5/traffic`) |
 | Dépendances | `pip3 install -r requirements.txt` (opencv-python, scikit-learn, tensorflow) |
 
 **Environnement conseillé.** TensorFlow suit les nouvelles versions de Python avec du retard. La consigne recommande Python 3.12 au maximum. Comme votre Mac a Python 3.15, créez un environnement virtuel (virtual environment) en 3.12 :

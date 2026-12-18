@@ -6,12 +6,12 @@
 
 | Ressource | Lien |
 |---|---|
-| Vidéo du cours (YouTube, sous-titres FR auto possibles) | https://youtu.be/WbzNRTTrX0g |
-| Page officielle de la semaine | https://cs50.harvard.edu/ai/weeks/0/ |
-| Notes du cours (anglais) | https://cs50.harvard.edu/ai/notes/0/ |
-| Diapositives (PDF) | https://cdn.cs50.net/ai/2020/spring/lectures/0/lecture0.pdf |
-| Code montré en cours | https://cdn.cs50.net/ai/2020/spring/lectures/0/src0.zip |
-| Quiz | https://cs50.harvard.edu/ai/quizzes/0/ |
+| Vidéo du cours (YouTube, sous-titres FR auto possibles) | <https://youtu.be/WbzNRTTrX0g> |
+| Page officielle de la semaine | <https://cs50.harvard.edu/ai/weeks/0/> |
+| Notes du cours (anglais) | <https://cs50.harvard.edu/ai/notes/0/> |
+| Diapositives (PDF) | <https://cdn.cs50.net/ai/2020/spring/lectures/0/lecture0.pdf> |
+| Code montré en cours | <https://cdn.cs50.net/ai/2020/spring/lectures/0/src0.zip> |
+| Quiz | <https://cs50.harvard.edu/ai/quizzes/0/> |
 
 ## Le cours en bref
 
@@ -123,8 +123,8 @@ Il y a 255 168 parties de morpion possibles, mais un nombre énorme aux échecs.
 
 | | |
 |---|---|
-| Consigne officielle | https://cs50.harvard.edu/ai/projects/0/degrees/ |
-| Fichiers de départ | https://cdn.cs50.net/ai/2023/x/projects/0/degrees.zip (déjà dans `cs50-ai/semaine-0/degrees`) |
+| Consigne officielle | <https://cs50.harvard.edu/ai/projects/0/degrees/> |
+| Fichiers de départ | <https://cdn.cs50.net/ai/2023/x/projects/0/degrees.zip> (déjà dans `cs50-ai/semaine-0/degrees`) |
 | Dépendances | aucune |
 
 ### Ce qu'on te donne
@@ -187,8 +187,8 @@ Sur `small`, tu peux comparer avec les chemins attendus de l'exemple de la consi
 
 | | |
 |---|---|
-| Consigne officielle | https://cs50.harvard.edu/ai/projects/0/tictactoe/ |
-| Fichiers de départ | https://cdn.cs50.net/ai/2023/x/projects/0/tictactoe.zip (déjà dans `cs50-ai/semaine-0/tictactoe`) |
+| Consigne officielle | <https://cs50.harvard.edu/ai/projects/0/tictactoe/> |
+| Fichiers de départ | <https://cdn.cs50.net/ai/2023/x/projects/0/tictactoe.zip> (déjà dans `cs50-ai/semaine-0/tictactoe`) |
 | Dépendances | `pip3 install -r requirements.txt` |
 
 ### Ce qu'on te donne

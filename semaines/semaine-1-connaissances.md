@@ -6,12 +6,12 @@
 
 | Ressource | Lien |
 |---|---|
-| Vidéo du cours (YouTube, sous-titres FR auto possibles) | https://youtu.be/HWQLez87vqM |
-| Page officielle de la semaine | https://cs50.harvard.edu/ai/weeks/1/ |
-| Notes du cours (anglais) | https://cs50.harvard.edu/ai/notes/1/ |
-| Diapositives (PDF) | https://cdn.cs50.net/ai/2020/spring/lectures/1/lecture1.pdf |
-| Code montré en cours | https://cdn.cs50.net/ai/2020/spring/lectures/1/src1.zip |
-| Quiz | https://cs50.harvard.edu/ai/quizzes/1/ |
+| Vidéo du cours (YouTube, sous-titres FR auto possibles) | <https://youtu.be/HWQLez87vqM> |
+| Page officielle de la semaine | <https://cs50.harvard.edu/ai/weeks/1/> |
+| Notes du cours (anglais) | <https://cs50.harvard.edu/ai/notes/1/> |
+| Diapositives (PDF) | <https://cdn.cs50.net/ai/2020/spring/lectures/1/lecture1.pdf> |
+| Code montré en cours | <https://cdn.cs50.net/ai/2020/spring/lectures/1/src1.zip> |
+| Quiz | <https://cs50.harvard.edu/ai/quizzes/1/> |
 
 ## Le cours en bref
 
@@ -125,8 +125,8 @@ Exemple : "tout le monde appartient à une maison" s'écrit avec ∀ et ∃ en u
 
 | | |
 |---|---|
-| Consigne officielle | https://cs50.harvard.edu/ai/projects/1/knights/ |
-| Fichiers de départ | https://cdn.cs50.net/ai/2023/x/projects/1/knights.zip (déjà dans `cs50-ai/semaine-1/knights`) |
+| Consigne officielle | <https://cs50.harvard.edu/ai/projects/1/knights/> |
+| Fichiers de départ | <https://cdn.cs50.net/ai/2023/x/projects/1/knights.zip> (déjà dans `cs50-ai/semaine-1/knights`) |
 | Dépendances | aucune |
 
 ### Ce qu'on te donne
@@ -181,8 +181,8 @@ Le programme affiche, pour chaque énigme, les personnages dont l'IA a pu déter
 
 | | |
 |---|---|
-| Consigne officielle | https://cs50.harvard.edu/ai/projects/1/minesweeper/ |
-| Fichiers de départ | https://cdn.cs50.net/ai/2023/x/projects/1/minesweeper.zip (déjà dans `cs50-ai/semaine-1/minesweeper`) |
+| Consigne officielle | <https://cs50.harvard.edu/ai/projects/1/minesweeper/> |
+| Fichiers de départ | <https://cdn.cs50.net/ai/2023/x/projects/1/minesweeper.zip> (déjà dans `cs50-ai/semaine-1/minesweeper`) |
 | Dépendances | `pip3 install -r requirements.txt` |
 
 ### Comprendre le principe
