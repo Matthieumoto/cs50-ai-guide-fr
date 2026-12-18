@@ -23,7 +23,7 @@ Pour chaque semaine : le cours résumé simplement, un petit lexique français-a
 | Projet | Semaine | État |
 |---|---|---|
 | Degrees | 0 | Rendu le 18/12/2026 |
-| Tic-Tac-Toe | 0 | À faire |
+| Tic-Tac-Toe | 0 | Rendu le 18/12/2026 |
 | Knights | 1 | À faire |
 | Minesweeper | 1 | À faire |
 | PageRank | 2 | À faire |
