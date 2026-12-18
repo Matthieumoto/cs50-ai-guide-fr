@@ -1,0 +1,16 @@
+- titre: Accueil
+  lien: /
+- titre: "Semaine 0 · Recherche"
+  lien: /semaines/semaine-0-recherche.html
+- titre: "Semaine 1 · Connaissances"
+  lien: /semaines/semaine-1-connaissances.html
+- titre: "Semaine 2 · Incertitude"
+  lien: /semaines/semaine-2-incertitude.html
+- titre: "Semaine 3 · Optimisation"
+  lien: /semaines/semaine-3-optimisation.html
+- titre: "Semaine 4 · Apprentissage"
+  lien: /semaines/semaine-4-apprentissage.html
+- titre: "Semaine 5 · Réseaux de neurones"
+  lien: /semaines/semaine-5-reseaux-de-neurones.html
+- titre: "Semaine 6 · Langage"
+  lien: /semaines/semaine-6-langage.html

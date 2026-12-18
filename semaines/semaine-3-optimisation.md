@@ -5,12 +5,12 @@
 ## Liens
 | Ressource | Lien |
 |---|---|
-| Vidéo du cours (YouTube, sous-titres FR auto possibles) | https://youtu.be/qK46ET1xk2A |
-| Page officielle de la semaine | https://cs50.harvard.edu/ai/weeks/3/ |
-| Notes du cours (anglais) | https://cs50.harvard.edu/ai/notes/3/ |
-| Diapositives (PDF) | https://cdn.cs50.net/ai/2020/spring/lectures/3/lecture3.pdf |
-| Code montré en cours | https://cdn.cs50.net/ai/2020/spring/lectures/3/src3.zip |
-| Quiz | https://cs50.harvard.edu/ai/quizzes/3/ |
+| Vidéo du cours (YouTube, sous-titres FR auto possibles) | <https://youtu.be/qK46ET1xk2A> |
+| Page officielle de la semaine | <https://cs50.harvard.edu/ai/weeks/3/> |
+| Notes du cours (anglais) | <https://cs50.harvard.edu/ai/notes/3/> |
+| Diapositives (PDF) | <https://cdn.cs50.net/ai/2020/spring/lectures/3/lecture3.pdf> |
+| Code montré en cours | <https://cdn.cs50.net/ai/2020/spring/lectures/3/src3.zip> |
+| Quiz | <https://cs50.harvard.edu/ai/quizzes/3/> |
 
 ## Le cours en bref
 
@@ -144,8 +144,8 @@ Une **heuristique** est une règle pratique : souvent efficace, jamais garantie.
 
 | | |
 |---|---|
-| Consigne officielle | https://cs50.harvard.edu/ai/projects/3/crossword/ |
-| Fichiers de départ | https://cdn.cs50.net/ai/2023/x/projects/3/crossword.zip (déjà dans `cs50-ai/semaine-3/crossword`) |
+| Consigne officielle | <https://cs50.harvard.edu/ai/projects/3/crossword/> |
+| Fichiers de départ | <https://cdn.cs50.net/ai/2023/x/projects/3/crossword.zip> (déjà dans `cs50-ai/semaine-3/crossword`) |
 | Dépendances | `pip3 install Pillow` (pour créer l'image de la grille) |
 
 ### Ce qu'on te donne

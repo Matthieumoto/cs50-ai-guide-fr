@@ -5,12 +5,12 @@
 ## Liens
 | Ressource | Lien |
 |---|---|
-| Vidéo du cours (YouTube, sous-titres FR auto possibles) | https://youtu.be/QAZc9xsQNjQ |
-| Page officielle de la semaine | https://cs50.harvard.edu/ai/weeks/6/ |
-| Notes du cours (anglais) | https://cs50.harvard.edu/ai/notes/6/ |
-| Diapositives (PDF) | https://cdn.cs50.net/ai/2023/x/lectures/6/lecture6.pdf |
-| Code montré en cours | https://cdn.cs50.net/ai/2023/x/lectures/6/src6.zip |
-| Quiz | https://cs50.harvard.edu/ai/quizzes/6/ |
+| Vidéo du cours (YouTube, sous-titres FR auto possibles) | <https://youtu.be/QAZc9xsQNjQ> |
+| Page officielle de la semaine | <https://cs50.harvard.edu/ai/weeks/6/> |
+| Notes du cours (anglais) | <https://cs50.harvard.edu/ai/notes/6/> |
+| Diapositives (PDF) | <https://cdn.cs50.net/ai/2023/x/lectures/6/lecture6.pdf> |
+| Code montré en cours | <https://cdn.cs50.net/ai/2023/x/lectures/6/src6.zip> |
+| Quiz | <https://cs50.harvard.edu/ai/quizzes/6/> |
 
 ## Le cours en bref
 
@@ -114,8 +114,8 @@ Le NLP regroupe toutes les tâches où l'IA reçoit du langage humain en entrée
 
 | | |
 |---|---|
-| Consigne officielle | https://cs50.harvard.edu/ai/projects/6/parser/ |
-| Fichiers de départ | https://cdn.cs50.net/ai/2023/x/projects/6/parser.zip (déjà dans `cs50-ai/semaine-6/parser`) |
+| Consigne officielle | <https://cs50.harvard.edu/ai/projects/6/parser/> |
+| Fichiers de départ | <https://cdn.cs50.net/ai/2023/x/projects/6/parser.zip> (déjà dans `cs50-ai/semaine-6/parser`) |
 | Dépendances | `pip3 install -r requirements.txt` (nltk) |
 
 ### Ce qu'on te donne
@@ -198,8 +198,8 @@ python3 parser.py
 
 | | |
 |---|---|
-| Consigne officielle | https://cs50.harvard.edu/ai/projects/6/attention/ |
-| Fichiers de départ | https://cdn.cs50.net/ai/2023/x/projects/6/attention.zip (déjà dans `cs50-ai/semaine-6/attention`) |
+| Consigne officielle | <https://cs50.harvard.edu/ai/projects/6/attention/> |
+| Fichiers de départ | <https://cdn.cs50.net/ai/2023/x/projects/6/attention.zip> (déjà dans `cs50-ai/semaine-6/attention`) |
 | Dépendances | `pip3 install -r requirements.txt` |
 
 **Environnement conseillé.** Ce projet utilise TensorFlow, qui suit les nouvelles versions de Python avec du retard. Comme votre Mac a Python 3.15, créez un environnement virtuel en 3.12 :

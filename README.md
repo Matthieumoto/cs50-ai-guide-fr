@@ -39,11 +39,11 @@ Pour chaque semaine : le cours résumé simplement, un petit lexique français-a
 
 | Ressource | Lien |
 |---|---|
-| Site du cours | https://cs50.harvard.edu/ai/ |
-| Toutes les vidéos (YouTube) | https://www.youtube.com/playlist?list=PLhQjrBD2T381PopUTYtMSstgk-hsTGkVm |
-| Inscription gratuite (edX) | https://www.edx.org/learn/artificial-intelligence/harvard-university-cs50-s-introduction-to-artificial-intelligence-with-python |
-| Carnet de notes CS50 | https://cs50.me/cs50ai |
-| Règles d'honnêteté académique | https://cs50.harvard.edu/ai/honesty/ |
+| Site du cours | <https://cs50.harvard.edu/ai/> |
+| Toutes les vidéos (YouTube) | <https://www.youtube.com/playlist?list=PLhQjrBD2T381PopUTYtMSstgk-hsTGkVm> |
+| Inscription gratuite (edX) | <https://www.edx.org/learn/artificial-intelligence/harvard-university-cs50-s-introduction-to-artificial-intelligence-with-python> |
+| Carnet de notes CS50 | <https://cs50.me/cs50ai> |
+| Règles d'honnêteté académique | <https://cs50.harvard.edu/ai/honesty/> |
 
 ## Avant de commencer
 

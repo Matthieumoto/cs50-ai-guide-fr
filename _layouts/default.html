@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% assign titre_page = page.title | default: site.title %}
+  <title>{% if page.url == "/" %}{{ site.title }}{% else %}{{ titre_page }} · {{ site.title }}{% endif %}</title>
+  <meta name="description" content="{{ site.description }}">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+  <input type="checkbox" id="menu-bascule" class="menu-bascule" aria-label="Ouvrir le menu">
+  <label for="menu-bascule" class="menu-bouton">Menu</label>
+  <nav class="menu" aria-label="Navigation du guide">
+    <a class="menu-titre" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    <ul>
+      {% for item in site.data.menu %}
+      {% assign actif = false %}
+      {% if page.url == item.lien %}{% assign actif = true %}{% endif %}
+      {% if item.lien == "/" and page.url == "/index.html" %}{% assign actif = true %}{% endif %}
+      <li><a href="{{ item.lien | relative_url }}"{% if actif %} class="actif" aria-current="page"{% endif %}>{{ item.titre }}</a></li>
+      {% endfor %}
+    </ul>
+    <p class="menu-pied">
+      <a href="https://cs50.harvard.edu/ai/">Site officiel CS50 AI</a><br>
+      <a href="{{ site.github.repository_url }}">Code source du guide</a>
+    </p>
+  </nav>
+  <main class="contenu">
+    {{ content }}
+  </main>
+</body>
+</html>

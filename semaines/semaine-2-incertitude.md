@@ -6,12 +6,12 @@
 
 | Ressource | Lien |
 |---|---|
-| Vidéo du cours (YouTube, sous-titres FR auto possibles) | https://youtu.be/D8RRq3TbtHU |
-| Page officielle de la semaine | https://cs50.harvard.edu/ai/weeks/2/ |
-| Notes du cours (anglais) | https://cs50.harvard.edu/ai/notes/2/ |
-| Diapositives (PDF) | https://cdn.cs50.net/ai/2020/spring/lectures/2/lecture2.pdf |
-| Code montré en cours | https://cdn.cs50.net/ai/2020/spring/lectures/2/src2.zip |
-| Quiz | https://cs50.harvard.edu/ai/quizzes/2/ |
+| Vidéo du cours (YouTube, sous-titres FR auto possibles) | <https://youtu.be/D8RRq3TbtHU> |
+| Page officielle de la semaine | <https://cs50.harvard.edu/ai/weeks/2/> |
+| Notes du cours (anglais) | <https://cs50.harvard.edu/ai/notes/2/> |
+| Diapositives (PDF) | <https://cdn.cs50.net/ai/2020/spring/lectures/2/lecture2.pdf> |
+| Code montré en cours | <https://cdn.cs50.net/ai/2020/spring/lectures/2/src2.zip> |
+| Quiz | <https://cs50.harvard.edu/ai/quizzes/2/> |
 
 ## Le cours en bref
 
@@ -162,8 +162,8 @@ Tâches possibles :
 
 | | |
 |---|---|
-| Consigne officielle | https://cs50.harvard.edu/ai/projects/2/pagerank/ |
-| Fichiers de départ | https://cdn.cs50.net/ai/2023/x/projects/2/pagerank.zip (déjà dans `cs50-ai/semaine-2/pagerank`) |
+| Consigne officielle | <https://cs50.harvard.edu/ai/projects/2/pagerank/> |
+| Fichiers de départ | <https://cdn.cs50.net/ai/2023/x/projects/2/pagerank.zip> (déjà dans `cs50-ai/semaine-2/pagerank`) |
 | Dépendances | aucune |
 
 ### Comprendre le principe
@@ -238,8 +238,8 @@ Le programme affiche les deux estimations, page par page. Compare-les : elles do
 
 | | |
 |---|---|
-| Consigne officielle | https://cs50.harvard.edu/ai/projects/2/heredity/ |
-| Fichiers de départ | https://cdn.cs50.net/ai/2023/x/projects/2/heredity.zip (déjà dans `cs50-ai/semaine-2/heredity`) |
+| Consigne officielle | <https://cs50.harvard.edu/ai/projects/2/heredity/> |
+| Fichiers de départ | <https://cdn.cs50.net/ai/2023/x/projects/2/heredity.zip> (déjà dans `cs50-ai/semaine-2/heredity`) |
 | Dépendances | aucune |
 
 ### Comprendre le principe
