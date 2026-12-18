@@ -18,6 +18,23 @@ Pour chaque semaine : le cours résumé simplement, un petit lexique français-a
 | 5 | Réseaux de neurones | Traffic | [Semaine 5](semaines/semaine-5-reseaux-de-neurones.md) |
 | 6 | Langage | Parser, Attention | [Semaine 6](semaines/semaine-6-langage.md) |
 
+## Ma progression
+
+| Projet | Semaine | État |
+|---|---|---|
+| Degrees | 0 | Rendu le 18/12/2026 |
+| Tic-Tac-Toe | 0 | À faire |
+| Knights | 1 | À faire |
+| Minesweeper | 1 | À faire |
+| PageRank | 2 | À faire |
+| Heredity | 2 | À faire |
+| Crossword | 3 | À faire |
+| Shopping | 4 | À faire |
+| Nim | 4 | À faire |
+| Traffic | 5 | À faire |
+| Parser | 6 | À faire |
+| Attention | 6 | À faire |
+
 ## Liens utiles
 
 | Ressource | Lien |
